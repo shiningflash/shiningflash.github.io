@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Moon &amp; Amirul · Wedding Reception</title><meta property="og:description" content="Friday, 8 January 2027 · Cox Carnival · Cox’s Bazar, Bangladesh">
+<style>
+@font-face{font-family:book;src:url(serif.ttf)}@font-face{font-family:pen;src:url(script.ttf)}
+*{margin:0;box-sizing:border-box}
+body{display:grid;place-items:center;min-height:100svh;background:#10252e;color:#203f49;font-family:book,serif}
+body:before{content:'';position:fixed;inset:0;background:linear-gradient(115deg,#06182455,#001222c9),url(night.webp) center 71%/cover;filter:blur(9px);transform:scale(1.05)}
+main{position:relative;container-type:size;width:min(100vw,62svh);height:93svh;min-height:540px;min-width:min(340px,100vw);overflow:hidden;box-shadow:0 20px 60px #0008;isolation:isolate}
+@media(max-aspect-ratio:7/10){main{width:100vw;height:100svh}}
+section{backface-visibility:hidden;position:absolute;inset:0;text-align:center;background:center/cover;transition:transform 1s cubic-bezier(.65,0,.22,1),opacity .9s;display:flex;align-items:center;flex-direction:column}
+section[inert]{opacity:0;transform:translateX(15%) scale(1.04)}
+section.past{transform:translateX(-65%) rotateY(30deg);transform-origin:left}
+#cover{background-image:url(paper.webp);justify-content:center;padding-bottom:4cqh}
+#cover:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,transparent 35%,#fff6d544,transparent 61%) 100% 0/300% 100%;animation:shine 10s ease infinite alternate}
+@keyframes shine{to{background-position:0 0}}
+h2,.label,button{font:normal max(12px,3.05cqw) book;letter-spacing:.19em;text-transform:uppercase}
+h1{font:normal min(23cqw,11.8cqh)/1.04 pen;margin:4cqh 0 3cqh;animation:ink 2s both}
+@keyframes ink{from{opacity:0;transform:translateY(12px);filter:blur(5px)}}
+em{display:block;color:#996c2c;font:italic .43em/.92 book;margin:.12em auto .26em}
+.label{letter-spacing:.22em;font-size:max(14px,3.8cqw)}
+button{background:none;border:none;color:inherit;cursor:pointer;padding:14px;position:absolute;z-index:4}
+#music{top:1.6%;right:3%;border-radius:50%;display:grid;place-items:center}
+#music[aria-pressed=true]{background:#ab864544}
+#next,#prev{bottom:5%;left:50%;transform:translateX(-50%);white-space:nowrap}
+#cover h2,.label,#next{text-shadow:0 0 6px #fff9e9,0 0 12px #fff9e9}#next:after,#prev:after{content:'';display:block;height:1px;background:currentColor;opacity:.65;margin:7px auto 0}
+#prev{left:14%;font-size:max(12px,2.8cqw)}
+main:not([data-page="0"]) #next,main:not([data-page="0"]) #prev{color:#fffaf0;text-shadow:0 1px 4px #00141e}
+main[data-page="2"]{color:#fff7e4}
+#letter{background-image:linear-gradient(transparent 73%,#072339ed),url(ink.webp);padding-top:7cqh}
+h3{font:normal 11cqw pen;color:#795525;margin-bottom:2.7cqh}
+p{font-size:min(4.95cqw,2.67cqh);line-height:1.32}
+p+p{margin-top:2cqh}
+.signature{margin:2.5cqh 0 0 31%;font:normal 7.2cqw pen}
+#details{background-image:linear-gradient(#061a3066,transparent 76%,#00121c99),url(night.webp);padding-top:12cqh}
+#details h2{color:#ffdfae}
+#details h3{color:inherit;margin:5cqh 0;font-size:13cqw}
+#details p{font-size:6cqw}
+small{display:block;font-size:4.6cqw;letter-spacing:.045em;margin-top:.7cqh}
+hr{width:14%;border:0;border-top:1px solid #e5bd83;margin:3.6cqh}
+canvas{position:absolute;width:100%;height:24%;bottom:0;left:0;mask-image:linear-gradient(transparent,#000 24%,transparent)}
+@media(prefers-reduced-motion:reduce){*,:after{animation:none!important;transition:none!important}}
+main[data-page="0"] #next{background:#fff6e0e6;border:1px solid #bfa877;padding:11px 19px;box-shadow:0 3px 12px #482e141a}main[data-page="0"] #next:after{display:none}#letter,#details{background-position:center bottom}#details{background-size:100% 100%}#letter{background-size:100% 100%}#cover h2{font-size:max(13px,3.3cqw)}
+
+#details{background-image:linear-gradient(transparent 79%,#10232fd9),url(coast.webp);color:#183a45;padding-top:7cqh}
+#details h2{color:#68451f;font-size:max(12px,3.2cqw);margin-bottom:1cqh}
+#details h3{font-size:min(12.5cqw,7.1cqh);margin:1.8cqh 0 2.3cqh;line-height:1.2}
+#details p{font-size:min(5.65cqw,3.35cqh);line-height:1.18}
+#details small,#details .meal{font-size:min(4.95cqw,2.94cqh)}
+#details .meal{margin-top:2.5cqh}
+hr{margin:2.3cqh;border-color:#ab7c47}
+canvas{mask-image:linear-gradient(90deg,transparent 42%,black 75%);height:30%;bottom:0;opacity:.7}
+#details:after{content:"";position:absolute;inset:70% 0 0;background:linear-gradient(transparent 25%,#10232fe6)}
+#details:not([inert])>*:not(canvas),#letter:not([inert])>*{animation:rise 1.05s .22s both}
+@keyframes rise{from{opacity:0;transform:translateY(9px)}}
+section{transition:transform 1.1s cubic-bezier(.22,.68,.2,1),opacity .85s}
+#cover:not([inert]) h1{animation:ink 1.8s both}
+#cover:not([inert]) .label{animation:rise 1.3s .55s both}
+#cover:after{mix-blend-mode:screen}
+main[data-page="2"] #music{color:#183a45}
+main:not([data-page="0"]) #next{left:62%}
+#prev,#next{bottom:max(2.8%,env(safe-area-inset-bottom))}
+#letter p{font-size:min(4.88cqw,2.67cqh)}
+@media(max-height:539px) and (orientation:landscape){main{min-height:540px}}
+@media(prefers-reduced-motion:reduce){section *{animation:none!important}}
+
+@font-face{font-family:lettering;src:url(italic.ttf)}
+#letter,#details{font-kerning:normal;text-rendering:optimizeLegibility}
+#letter{padding-top:5.8cqh}
+#letter h3{font-size:min(14cqw,7.7cqh);line-height:1.2;color:#213f48;margin-bottom:2.1cqh}
+#letter p{font:normal min(5.32cqw,2.85cqh)/1.29 lettering,serif}
+#letter p+p{margin-top:1.8cqh}
+.signature{margin:2.3cqh 0 0 27%;font-size:min(9.4cqw,5.2cqh);color:#1c3943}
+.signature i,#details i{font:normal .56em lettering;color:#94632b;vertical-align:.16em}
+#details h2{letter-spacing:.24em;color:#704f28}
+#details h3{font-size:min(14.2cqw,7.8cqh);margin:2.2cqh 0}
+#details p:first-of-type{font:normal min(6.35cqw,3.5cqh)/1.2 lettering}
+#details small,#details .meal{font:normal min(4.7cqw,2.72cqh)/1.3 book;letter-spacing:.055em;font-variant-numeric:lining-nums}
+#details hr{margin:2.1cqh auto;width:20%;border:none;height:1px;background:linear-gradient(90deg,transparent,#9f753c,transparent)}
+#details p:nth-of-type(2) small{font:normal min(5.5cqw,3.1cqh)/1.1 lettering;letter-spacing:.015em}
+#details .meal{margin-top:2cqh}
+#details .meal span{font:normal 1.1em lettering;letter-spacing:0}
+</style><audio preload="auto" loop src="tide.mp3"></audio>
+<main data-page="0">
+<section id="cover"><h2>Wedding Reception</h2><h1>Moon <em>&amp;</em> Amirul</h1><div class="label">08 · 01 · 2027</div></section>
+<section id="letter" inert><h3>With love</h3>
+<p>One day, when we tell the story<br>of this evening by the sea,<br>we’d love to be able to turn to you<br>and say, “Do you remember?”</p>
+<p>It would be our joy to welcome you<br>to Cox’s Bazar and celebrate<br>our wedding reception together.</p>
+<div class="signature">Moon <i>&amp;</i> Amirul</div></section>
+<section id="details" inert><canvas aria-hidden="true"></canvas><h2>Wedding Reception</h2><h3>Moon <i>&amp;</i> Amirul</h3><p>Friday, 8 January 2027<small>3:00 PM – 10:00 PM</small></p><hr><h2>Venue</h2><p>D. Gloria Hall, Cox Carnival<small>Cox’s Bazar</small></p><p class="meal"><span>Food:</span> 6:00 PM – 8:00 PM</p></section>
+<button id="music" aria-label="Play music" aria-pressed="false"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M8 17V6l12-3v12h-1.5V7L9.5 9.3V17Z"/><ellipse cx="6" cy="17" rx="3.5" ry="2.7"/><ellipse cx="16.5" cy="15" rx="3.5" ry="2.7"/></svg></button>
+<button id="prev" hidden>Back</button><button id="next">Open invitation</button></main>
+<script>
+const main=document.querySelector('main'),pages=[...document.querySelectorAll('section')],back=document.querySelector('#prev'),forward=document.querySelector('#next');
+let page=0,x;
+function show(i){
+if(i>0)start();page=Math.max(0,Math.min(i,2));main.dataset.page=page;
+pages.forEach((s,j)=>{s.inert=j!==page;s.classList.toggle('past',j<page)});
+back.hidden=!page;forward.textContent=['Open invitation','Reception details','Return to cover'][page]}
+forward.onclick=()=>show((page+1)%3);back.onclick=()=>show(page-1);
+onkeydown=e=>{if(e.key==='ArrowRight')show(page+1);if(e.key==='ArrowLeft')show(page-1)};
+main.ontouchstart=e=>x=e.touches[0].clientX;
+main.ontouchend=e=>{let dx=x-e.changedTouches[0].clientX;if(Math.abs(dx)>55)show(page+Math.sign(dx))};
+const song=document.querySelector('audio'),b=document.querySelector('#music');
+let muted=false;
+function start(){if(!muted&&song.paused)song.play().catch(()=>{})}
+function sync(){b.setAttribute('aria-pressed',String(!song.paused));b.setAttribute('aria-label',song.paused?'Play music':'Pause music')}
+song.onplay=song.onpause=sync;
+b.onclick=()=>{muted=!song.paused;if(muted)song.pause();else start()};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&page)start()});
+const c=document.querySelector('canvas'),g=c.getContext('2d'),im=new Image(),reduce=matchMedia('(prefers-reduced-motion:reduce)');
+im.src='coast.webp';let last=0;
+function animate(t){
+requestAnimationFrame(animate);if(page!==2||!im.naturalWidth||t-last<45||reduce.matches)return;last=t;
+let w=main.clientWidth,h=main.clientHeight,r=Math.max(w/im.width,h/im.height),W=w,H=h;
+if(c.width!==w*2||c.height!==Math.round(h*.60)){c.width=w*2;c.height=Math.round(h*.60)}
+for(let y=0;y<c.height;y++){
+let d=y/c.height,s=.75*Math.sin(43*d-t*.0016)+.45*Math.sin(92*d-t*.002);
+g.drawImage(im,0,((H-h)/2+h*.70+y/2+s)*im.height/h,im.width,.5*im.height/h,w-W,y,W*2,1)}
+}
+requestAnimationFrame(animate)
+</script></html>
